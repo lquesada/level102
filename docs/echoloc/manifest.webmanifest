@@ -3,7 +3,7 @@
  "name": "ECHOLOC",
  "short_name": "ECHOLOC",
  "description": "You cannot see. Echolocate through dark halls, find the exit, and don't let them hear you.",
- "start_url": "/echoloc/",
+ "start_url": "/echoloc/play/",
  "scope": "/echoloc/",
  "display": "fullscreen",
  "display_override": [
