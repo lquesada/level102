@@ -4,7 +4,7 @@
 // The game page: NETWORK FIRST (online you always get the current build; the browser's own HTTP cache rules apply), the cached copy
 // only when the network fails or is very slow. Icons + manifest: cache first (they only change with a new worker anyway).
 'use strict';
-const CACHE = 'echoloc-2.0.0-68e34738a4b5';
+const CACHE = 'echoloc-2.0.1-1c3cb8fa765a';
 const BASE = new URL('./', self.location).pathname;               // /echoloc/
 const PAGE = BASE + 'play/';                                       // the one cache key for the game page (Luis 2026-12-21: the game moved to /echoloc/play/;
                                                                    // /echoloc/ is the homepage, and the start of apps installed before: see below)
